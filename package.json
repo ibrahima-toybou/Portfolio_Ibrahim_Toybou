@@ -1,0 +1,8 @@
+{
+  "name": "portfolio-ibrahim-toybou",
+  "private": true,
+  "description": "Portfolio d'Ibrahim Toybou (site HTML/CSS statique)",
+  "engines": {
+    "node": "26.x"
+  }
+}
