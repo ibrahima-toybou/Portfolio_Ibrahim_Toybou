@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ushaguzi wa Madina, plateforme de recensement électoral et de vote en ligne vérifiable pour le quartier Madina, par Ibrahim Toybou."
+    />
+    <link rel="stylesheet" href="projet-detail.css" />
+    <title>Ushaguzi wa Madina · Projets · Ibrahim Toybou</title>
+  </head>
+  <body>
+    <div class="page">
+      <header class="haut-page">
+        <a href="index.html" class="logo">Ibrahim<strong>.</strong></a>
+        <a href="project.html" class="retour">&larr; Projets</a>
+      </header>
+
+      <main>
+        <section class="entete">
+          <span class="etiquette">Vote en ligne · 2026</span>
+          <h1>Ushaguzi wa <span>Madina</span></h1>
+          <p class="accroche">
+            Une plateforme de recensement électoral et de vote en ligne pour
+            le quartier Madina, où chacun peut vérifier que l’élection n’a pas
+            été truquée.
+          </p>
+          <ul class="tags">
+            <li>React</li>
+            <li>Vite</li>
+            <li>React Router</li>
+            <li>Supabase</li>
+            <li>Cryptographie</li>
+          </ul>
+        </section>
+
+        <section class="faits" aria-label="Faits clés">
+          <div class="fait">
+            <span class="petit">Rôle</span>
+            <span class="grand">Conception, design et développement</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Bulletins</span>
+            <span class="grand">Chiffrés et vérifiables</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Clé de l’élection</span>
+            <span class="grand">Partagée entre gardiens</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Émargement</span>
+            <span class="grand">Public</span>
+          </div>
+        </section>
+
+        <div class="deux-colonnes">
+          <section class="bloc">
+            <h2>Contexte</h2>
+            <p>
+              Le quartier <strong>Madina</strong> avait besoin d’organiser un
+              recensement puis un vote. Le défi : un vote en ligne doit être
+              secret, mais aussi prouver à tout le monde que les résultats
+              sont justes.
+            </p>
+          </section>
+          <section class="bloc">
+            <h2>Besoins</h2>
+            <ul class="liste">
+              <li>Recenser les électeurs et tenir la liste électorale</li>
+              <li>Voter depuis son téléphone, en secret</li>
+              <li>Empêcher qu’une seule personne puisse lire les votes</li>
+              <li>Permettre à chacun de vérifier le résultat</li>
+            </ul>
+          </section>
+        </div>
+
+        <section class="bloc">
+          <h2>Comment ça marche</h2>
+          <ul class="liste">
+            <li>
+              <strong>Bulletin scellé</strong> : chaque vote est chiffré dans
+              le navigateur de l’électeur. Deux personnes qui votent pareil
+              produisent des bulletins totalement différents.
+            </li>
+            <li>
+              <strong>Gardiens</strong> : la clé de l’élection est construite
+              à partir de parts créées par plusieurs gardiens, chacun sur sa
+              machine. La clé complète n’existe nulle part.
+            </li>
+            <li>
+              <strong>Empreinte de l’urne</strong> : une suite de caractères
+              qui change si un seul bulletin est modifié. On peut la partager
+              et la recalculer le lendemain.
+            </li>
+            <li>
+              <strong>Vérificateur</strong> : sans parler à aucun serveur,
+              il refait tous les contrôles à partir du dossier publié (urne
+              non modifiée, bonne clé, total juste, ouverture honnête par les
+              gardiens).
+            </li>
+            <li>
+              <strong>Émargement public, dépouillement et résultats</strong>,
+              plus une page « Comprendre » qui explique aussi ce que le
+              système ne peut pas faire.
+            </li>
+          </ul>
+        </section>
+
+        <section class="bloc">
+          <h2>Mise en œuvre</h2>
+          <p>
+            L’application est en <strong>React</strong> avec Vite et React
+            Router. Elle a un espace électeur (vote, vérification, résultats),
+            un espace <strong>comité</strong> (inscriptions, candidats, codes
+            d’accès, scrutin) et un espace <strong>gardien</strong>. Les
+            données sont dans <strong>Supabase</strong>.
+          </p>
+          <p>
+            La partie cryptographique (bulletin, empreinte, gardiens,
+            vérificateur) est écrite dans des modules séparés, commentés en
+            français pour qu’un vérificateur indépendant puisse refaire les
+            calculs.
+          </p>
+        </section>
+
+        <section class="bloc">
+          <h2>Ce que j’ai appris</h2>
+          <ul class="liste">
+            <li>Les bases du chiffrement appliqué au vote</li>
+            <li>Concevoir un système où la confiance ne repose sur personne</li>
+            <li>Expliquer un sujet technique à des électeurs non spécialistes</li>
+          </ul>
+        </section>
+
+        <nav class="competences" aria-label="Compétences utilisées">
+          <span>Compétences utilisées <span class="bleu">:</span></span>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="js.html">JS</a>
+          <a href="sql.html">SQL</a>
+        </nav>
+      </main>
+    </div>
+  </body>
+</html>

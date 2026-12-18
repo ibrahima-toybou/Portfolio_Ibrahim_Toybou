@@ -624,3 +624,30 @@ span {
     width: 100%;
   }
 }
+
+/* Lien vers les derniers projets (mise à jour décembre 2026) */
+.home-content p.recent {
+  margin-top: 1rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+.home-content p.recent a {
+  color: rgb(14, 147, 236);
+  border-bottom: 1px solid rgba(14, 147, 236, 0.4);
+}
+.home-content p.recent a:hover {
+  border-bottom-color: rgb(14, 147, 236);
+}
+
+a:focus-visible {
+  outline: 2px solid rgb(14, 147, 236);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}

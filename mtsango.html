@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mtsango, plateforme de gestion de cotisations pour associations, tontines et cagnottes, conçue et développée par Ibrahim Toybou."
+    />
+    <link rel="stylesheet" href="projet-detail.css" />
+    <title>Mtsango · Projets · Ibrahim Toybou</title>
+  </head>
+  <body>
+    <div class="page">
+      <header class="haut-page">
+        <a href="index.html" class="logo">Ibrahim<strong>.</strong></a>
+        <a href="project.html" class="retour">&larr; Projets</a>
+      </header>
+
+      <main>
+        <section class="entete">
+          <span class="etiquette">Projet personnel · 2026 · En cours</span>
+          <h1>Mtsango<span>.</span></h1>
+          <p class="accroche">
+            Une plateforme web pour gérer les cotisations d’une association,
+            d’une tontine ou d’une cagnotte : qui a payé, qui est en retard,
+            où en est le budget.
+          </p>
+          <ul class="tags">
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>Vite</li>
+            <li>Supabase</li>
+            <li>PostgreSQL</li>
+            <li>Vercel</li>
+          </ul>
+        </section>
+
+        <section class="faits" aria-label="Faits clés">
+          <div class="fait">
+            <span class="petit">Rôle</span>
+            <span class="grand">Conception, design et développement</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Base de données</span>
+            <span class="grand">24 migrations SQL</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Sécurité</span>
+            <span class="grand">RLS sur toutes les tables</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Prochaine étape</span>
+            <span class="grand">Test avec une association</span>
+          </div>
+        </section>
+
+        <div class="deux-colonnes">
+          <section class="bloc">
+            <h2>Contexte</h2>
+            <p>
+              Dans beaucoup d’associations, le suivi des cotisations se fait
+              sur un cahier ou un tableur partagé. On perd vite la trace de
+              qui a payé quoi, les reçus manquent et les relances se font à la
+              main.
+            </p>
+            <p>
+              <strong>Mtsango</strong> remplace ce suivi par une application
+              simple, pensée pour des trésoriers bénévoles.
+            </p>
+          </section>
+          <section class="bloc">
+            <h2>Besoins</h2>
+            <ul class="liste">
+              <li>Suivre les paiements de chaque membre, période par période</li>
+              <li>Remettre un reçu à chaque paiement</li>
+              <li>Relancer les retardataires sans les harceler</li>
+              <li>Tenir le budget de l’association (prévu / réalisé)</li>
+              <li>Protéger des données personnelles (RGPD)</li>
+            </ul>
+          </section>
+        </div>
+
+        <section class="bloc">
+          <h2>Ce que fait l’application</h2>
+          <ul class="liste">
+            <li>
+              <strong>Caisses</strong> : création à partir de modèles, grille
+              des périodes avec un « timbre » par mois (payé, partiel, vide).
+            </li>
+            <li>
+              <strong>Membres</strong> : ajout à la main ou import Excel,
+              fiche détaillée, effacement RGPD.
+            </li>
+            <li>
+              <strong>Paiements</strong> : reçu à talon imprimable, numéroté
+              sans trou par la base ; un paiement ne se modifie jamais, il
+              s’annule avec un motif.
+            </li>
+            <li>
+              <strong>Budget</strong> : prévu / réalisé par ligne, alerte
+              avant dépassement, bilan imprimable et export CSV.
+            </li>
+            <li>
+              <strong>Relances</strong> : calendrier (J-7, jour J, J+3…),
+              seulement par les canaux que le membre a acceptés.
+            </li>
+            <li>
+              <strong>Espace membres</strong> sans compte : chaque membre
+              consulte sa situation et ses reçus avec un code.
+            </li>
+            <li>
+              <strong>MAM</strong>, un assistant qui répond aux questions des
+              membres à partir de la FAQ et des documents de l’association.
+            </li>
+            <li>
+              <strong>Exports</strong> : PDF par caisse, bilan général,
+              tableaux Excel.
+            </li>
+          </ul>
+        </section>
+
+        <section class="bloc">
+          <h2>Mise en œuvre</h2>
+          <p>
+            Le front est en <strong>React + TypeScript</strong> avec Vite,
+            organisé par domaine (caisses, membres, paiements, budget,
+            relances…), avec un seul fichier par domaine qui parle à la base.
+          </p>
+          <p>
+            Le back repose sur <strong>Supabase</strong> : PostgreSQL, Auth,
+            Edge Functions en Deno pour l’envoi des emails (Brevo) et pour
+            l’assistant. Toute la sécurité est dans la base : chaque table a
+            ses règles d’accès (Row Level Security), avec trois rôles
+            (propriétaire, trésorier, lecteur), une validation des saisies et
+            un archivage à la place des suppressions.
+          </p>
+          <p>
+            Les règles de sécurité sont écrites dans un
+            <strong>SECURITY.md</strong> et vérifiées par des tests SQL
+            relancés après chaque migration.
+          </p>
+        </section>
+
+        <section class="bloc">
+          <h2>Ce que j’ai appris</h2>
+          <ul class="liste">
+            <li>Concevoir une base de données où la sécurité ne dépend pas de l’interface</li>
+            <li>Gérer des opérations d’argent : traçabilité, annulation, numérotation</li>
+            <li>Appliquer le RGPD dans le code : consentements, export, effacement</li>
+            <li>Créer une identité visuelle propre au métier (reçu à talon, timbre)</li>
+          </ul>
+        </section>
+
+        <nav class="competences" aria-label="Compétences utilisées">
+          <span>Compétences utilisées <span class="bleu">:</span></span>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="js.html">JS</a>
+          <a href="sql.html">SQL</a>
+        </nav>
+      </main>
+    </div>
+  </body>
+</html>

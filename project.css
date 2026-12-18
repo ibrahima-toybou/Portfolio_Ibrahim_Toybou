@@ -979,3 +979,82 @@ body {
     height: 16rem;
   }
 }
+
+/* ---- Projets récents (mise à jour décembre 2026) ----
+   Même bleu que le reste du site : il marque ce qui est récent
+   et les technologies. Les cartes récentes ont un trait bleu en haut. */
+.title-intro {
+  margin-top: 0.75rem;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #aaa;
+}
+
+.project-card--recent {
+  border-color: rgba(14, 147, 236, 0.35);
+}
+
+.project-card--recent::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #0e93ec, transparent);
+  z-index: 2;
+}
+
+.project-meta {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #0e93ec;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: -0.5rem 0 1.5rem;
+  list-style: none;
+}
+
+.project-tags li {
+  padding: 0.2rem 0.7rem;
+  font-size: 0.85rem;
+  border: 1px solid rgba(14, 147, 236, 0.25);
+  background: rgba(14, 147, 236, 0.08);
+  border-radius: 999px;
+  color: #fff;
+}
+
+.project-link {
+  min-height: 44px;
+}
+
+a:focus-visible {
+  outline: 2px solid #0e93ec;
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+  .project-card:hover,
+  .project-link:hover,
+  .project-link:hover i {
+    transform: none;
+  }
+}

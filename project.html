@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,13 +10,9 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <title>Projets</title>
+    <title>Projets · Ibrahim Toybou</title>
+    <meta name="description" content="Les projets d'Ibrahim Toybou, développeur web : Mtsango, WEU, Ushaguzi wa Madina, stages et projets de formation." />
     <link rel="stylesheet" href="project.css" />
-    <!-- linking swiperJS CSS -->
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
-    />
   </head>
   <body>
     <header class="header">
@@ -25,9 +21,9 @@
       >
       <i class="fa-solid fa-bars" id="menu-icon"></i>
       <nav class="navbar">
-        <a href="index.html" class="active">Accueil</a>
+        <a href="index.html">Accueil</a>
         <a href="skills.html">Compétences</a>
-        <a href="#projects">Projets</a>
+        <a href="project.html" class="active" aria-current="page">Projets</a>
         <a href="contact.html">Contacts</a>
         <!-- <a href="vt.html" id="vt">Veille Technologique</a> -->
       </nav>
@@ -36,9 +32,55 @@
     <div class="containeur">
       <div class="title">
         <h1>Mes<strong id="my"> Projets</strong></h1>
+        <p class="title-intro">Mes projets récents d'abord, puis mes stages et projets de formation.</p>
       </div>
-      <section class="projects-container">
+      <section class="projects-container" id="projects">
         <div class="projects-grid">
+          <article class="project-card project-card--recent">
+            <div class="project-content">
+              <span class="project-meta">2026 · Projet personnel</span>
+              <h2 class="project-title">Mtsango</h2>
+              <p class="project-description">
+                Plateforme de gestion de cotisations pour associations et tontines : paiements, reçus, budget, relances et espace membres.
+              </p>
+              <ul class="project-tags"><li>React</li><li>TypeScript</li><li>Supabase</li></ul>
+              <a href="mtsango.html" class="project-link">
+                Voir les détails
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card--recent">
+            <div class="project-content">
+              <span class="project-meta">2026 · Civic tech</span>
+              <h2 class="project-title">WEU</h2>
+              <p class="project-description">
+                Plateforme civic tech de collecte des déchets du quartier Madina (Comores) : app mobile hors ligne et site d'administration.
+              </p>
+              <ul class="project-tags"><li>React Native</li><li>React</li><li>Supabase</li></ul>
+              <a href="weu.html" class="project-link">
+                Voir les détails
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card--recent">
+            <div class="project-content">
+              <span class="project-meta">2026 · Vote en ligne</span>
+              <h2 class="project-title">Ushaguzi wa Madina</h2>
+              <p class="project-description">
+                Plateforme de recensement électoral et de vote en ligne, avec bulletins chiffrés et résultats vérifiables par tous.
+              </p>
+              <ul class="project-tags"><li>React</li><li>Supabase</li><li>Cryptographie</li></ul>
+              <a href="ushaguzi.html" class="project-link">
+                Voir les détails
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
           <div class="project-card">
             <!-- <img src="Efci (2).png" alt="Stage EFCI" class="project-image" /> -->
             <div class="project-content">
@@ -144,11 +186,7 @@
         </div>
       </section>
     </div>
-
-    <!-- linking swiperJS script -->
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <!-- linking projectJS -->
     <script src="project.js"></script>
-    <script src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>
   </body>
 </html>

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="WEU, plateforme civic tech de gestion de la collecte des déchets du quartier Madina (Comores) : app mobile et site d'administration, par Ibrahim Toybou."
+    />
+    <link rel="stylesheet" href="projet-detail.css" />
+    <title>WEU · Projets · Ibrahim Toybou</title>
+  </head>
+  <body>
+    <div class="page">
+      <header class="haut-page">
+        <a href="index.html" class="logo">Ibrahim<strong>.</strong></a>
+        <a href="project.html" class="retour">&larr; Projets</a>
+      </header>
+
+      <main>
+        <section class="entete">
+          <span class="etiquette">Projet civic tech · 2026</span>
+          <h1>WEU<span>.</span></h1>
+          <p class="accroche">
+            Une plateforme mobile et web pour digitaliser la collecte des
+            déchets et les cotisations du quartier Madina, aux Comores.
+          </p>
+          <ul class="tags">
+            <li>React Native</li>
+            <li>Expo Router</li>
+            <li>React</li>
+            <li>Supabase</li>
+            <li>Edge Functions (Deno)</li>
+            <li>Resend</li>
+          </ul>
+        </section>
+
+        <section class="faits" aria-label="Faits clés">
+          <div class="fait">
+            <span class="petit">Rôle</span>
+            <span class="grand">Conception, design et développement</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Utilisateurs</span>
+            <span class="grand">Habitants, agent, admin</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Plateformes</span>
+            <span class="grand">App mobile + site admin</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Réseau</span>
+            <span class="grand">Fonctionne hors ligne</span>
+          </div>
+        </section>
+
+        <div class="deux-colonnes">
+          <section class="bloc">
+            <h2>Contexte</h2>
+            <p>
+              Dans le quartier <strong>Madina</strong>, la collecte des
+              déchets et les cotisations des ménages étaient suivies sur
+              papier. Difficile de savoir quels points de collecte étaient
+              pleins, qui avait cotisé et où envoyer l’agent.
+            </p>
+            <p>
+              <strong>WEU</strong> remplace ce suivi papier par une solution
+              en temps réel.
+            </p>
+          </section>
+          <section class="bloc">
+            <h2>Besoins</h2>
+            <ul class="liste">
+              <li>Suivre les dépôts et cotisations de chaque ménage</li>
+              <li>Connaître l’état des points de collecte en temps réel</li>
+              <li>Organiser les tournées de l’agent de terrain</li>
+              <li>Fonctionner malgré un réseau instable</li>
+              <li>Envoyer un reçu à chaque paiement</li>
+            </ul>
+          </section>
+        </div>
+
+        <section class="bloc">
+          <h2>Trois interfaces</h2>
+          <ul class="liste">
+            <li>
+              <strong>Habitant (mobile)</strong> : pointage d’un dépôt en un
+              geste, même sans réseau ; suivi de sa cotisation et historique.
+            </li>
+            <li>
+              <strong>Agent de terrain (mobile)</strong> : tournées proposées
+              selon le remplissage des points, validation des vidages.
+            </li>
+            <li>
+              <strong>Administrateur (web)</strong> : gestion des ménages,
+              des cotisations, des points de collecte et des tournées ;
+              tableau de bord financier ; reçus envoyés automatiquement par
+              email.
+            </li>
+          </ul>
+        </section>
+
+        <section class="bloc">
+          <h2>Mise en œuvre</h2>
+          <p>
+            Un seul dépôt regroupe l’<strong>app mobile</strong> (React Native
+            avec Expo Router), le <strong>site d’administration</strong>
+            (React, CSS Modules) et les
+            <strong>fonctions serveur</strong> Supabase (création de compte,
+            mot de passe oublié, facturation).
+          </p>
+          <p>
+            L’app mobile enregistre les actions en local (AsyncStorage) quand
+            il n’y a pas de réseau, puis les synchronise automatiquement. Les
+            points de collecte ont des seuils d’alerte et un historique de
+            vidage. Toutes les tables sont protégées par Row Level Security :
+            chacun ne voit que ce qui le concerne.
+          </p>
+        </section>
+
+        <section class="bloc">
+          <h2>Ce que j’ai appris</h2>
+          <ul class="liste">
+            <li>Construire une app mobile qui marche hors ligne et se synchronise</li>
+            <li>Partager une même base entre mobile et web, avec des rôles différents</li>
+            <li>Écrire des Edge Functions pour les actions sensibles</li>
+            <li>Concevoir pour un vrai terrain, avec de vrais utilisateurs</li>
+          </ul>
+        </section>
+
+        <nav class="competences" aria-label="Compétences utilisées">
+          <span>Compétences utilisées <span class="bleu">:</span></span>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="js.html">JS</a>
+          <a href="sql.html">SQL</a>
+        </nav>
+      </main>
+    </div>
+  </body>
+</html>
