@@ -1,96 +1,121 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="stage.css" />
-    <title>Projet Base de Données</title>
+    <meta name="description" content="Conception d&#x27;une base de données pour un tournoi de football (MCD, MLD, SQL), projet d&#x27;Ibrahim Toybou." />
+    <link rel="stylesheet" href="projet-detail.css" />
+    <title>Base de données : tournoi de football · Ibrahim Toybou</title>
   </head>
   <body>
-    <div class="container">
-      <h2 class="head">
-        Création d'une <span>Base de Données - Tournoi de Football</span>
-      </h2>
-      <a id="retour" href="project.html">Retour</a>
-      <div class="cartons">
-        <div class="haut">
-          <div class="carton">
-            <h3>Contexte</h3>
+    <div class="page">
+      <header class="haut-page">
+        <a href="index.html" class="logo">Ibrahim<strong>.</strong></a>
+        <a href="project.html" class="retour">&larr; Projets</a>
+      </header>
+
+      <main>
+        <section class="entete">
+          <span class="etiquette">Projet pédagogique · Base de données</span>
+          <h1>Tournoi de <span>football</span></h1>
+          <p class="accroche">
+            La conception complète d’une base de données, du modèle conceptuel jusqu’aux requêtes SQL.
+          </p>
+          <ul class="tags">
+            <li>SQL</li>
+            <li>MySQL</li>
+            <li>Looping</li>
+          </ul>
+        </section>
+
+        <section class="faits" aria-label="Faits clés">
+          <div class="fait">
+            <span class="petit">Cadre</span>
+            <span class="grand">Projet pédagogique</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Modèles</span>
+            <span class="grand">MCD puis MLD</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Base</span>
+            <span class="grand">MySQL</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Entités</span>
+            <span class="grand">Équipe, joueur, match, résultat</span>
+          </div>
+        </section>
+
+        <div class="deux-colonnes">
+          <section class="bloc">
+            <h2>Contexte</h2>
             <p>
-              Dans un <span class="color-text">cadre pédagogique</span>, j'ai
-              réalisé un projet de base de données portant sur l’organisation
-              d’un <span class="color-text">tournoi de football</span>.
-              L’objectif était de modéliser et gérer les données liées aux
-              <span class="color-text">équipes</span>,
-              <span class="color-text">joueurs</span>,
-              <span class="color-text">matchs</span> et
-              <span class="color-text">résultats</span>. <br /><br />
-              Le projet a été mené en plusieurs étapes : de la
-              <span class="color-text">modélisation conceptuelle</span> jusqu’à
-              la
-              <span class="color-text"
-                >création et exploitation de la base</span
-              >
-              avec SQL.
+              J’ai réalisé une base de données pour l’organisation d’un <strong>tournoi de football</strong> : équipes, joueurs, matchs et résultats.
             </p>
-          </div>
-          <div class="carton">
-            <h3>Objectifs</h3>
-            <ol class="besoins" type="1">
+            <p>
+              Le projet va de la <strong>modélisation conceptuelle</strong> jusqu’à la <strong>création et l’exploitation de la base</strong> en SQL.
+            </p>
+          </section>
+
+          <section class="bloc">
+            <h2>Objectifs</h2>
+            <ul class="liste">
               <li>Concevoir un Modèle Conceptuel de Données (MCD)</li>
-              <a href="mcd.png"> <div class="preuve">voir un extrait</div></a>
-              <li>Créer un Modèle Logique de Données (MLD)</li>
-              <a href="mld.png"> <div class="preuve">voir un extrait</div></a>
+              <li>Créer le Modèle Logique de Données (MLD)</li>
               <li>Générer la base de données en SQL</li>
-              <a href="sql.creation.png">
-                <div class="preuve">voir un extrait</div></a
-              >
-              <li>Permettre la gestion des équipes, joueurs et matchs</li>
-            </ol>
+              <li>Gérer les équipes, les joueurs et les matchs</li>
+            </ul>
+          </section>
+
+        </div>
+
+        <div class="deux-colonnes">
+          <section class="bloc">
+            <h2>Étapes</h2>
+            <ul class="liste">
+              <li>MCD avec les entités Équipe, Joueur, Match, Résultat</li>
+              <li>Traduction en MLD, puis en script SQL</li>
+              <li>Création de la base dans MySQL</li>
+              <li>Insertion de données et tests de requêtes</li>
+            </ul>
+          </section>
+
+          <section class="bloc">
+            <h2>Fonctionnalités</h2>
+            <ul class="liste">
+              <li>Ajout d’équipes et de joueurs</li>
+              <li>Programmation et enregistrement des matchs</li>
+              <li>Stockage des scores et résultats</li>
+              <li>Requêtes de classement par points</li>
+            </ul>
+          </section>
+
+        </div>
+
+        <section class="bloc">
+          <h2>Extraits</h2>
+          <div class="extraits">
+            <a class="extrait" href="mcd.png" target="_blank" rel="noopener">
+              <img src="mcd.png" alt="Modèle conceptuel (MCD)" loading="lazy" />
+              <span>Modèle conceptuel (MCD)</span>
+            </a>
+            <a class="extrait" href="mld.png" target="_blank" rel="noopener">
+              <img src="mld.png" alt="Modèle logique (MLD)" loading="lazy" />
+              <span>Modèle logique (MLD)</span>
+            </a>
+            <a class="extrait" href="sql.creation.png" target="_blank" rel="noopener">
+              <img src="sql.creation.png" alt="Création de la base en SQL" loading="lazy" />
+              <span>Création de la base en SQL</span>
+            </a>
           </div>
-        </div>
-        <div class="milieu">
-          <h3 class="color-text">Étapes du projet</h3>
-          <br />
-          <ul class="description">
-            <li>
-              Création du MCD avec les entités : Équipe, Joueur, Match, Résultat
-            </li>
-            <li>Traduction en MLD, puis en script SQL</li>
-            <li>Création de la base dans MySQL</li>
-            <li>Insertion de données et tests de requêtes</li>
-          </ul>
+        </section>
 
-          <ul class="technologies">
-            <li><strong>Technologies utilisées :</strong></li>
-            <ul>
-              <li class="text-décalé">SQL</li>
-              <li class="text-décalé">MySQL</li>
-              <li class="text-décalé">Looping pour le MCD</li>
-            </ul>
-          </ul>
-
-          <ul class="fonctionnalites">
-            <li><strong>Fonctionnalités de la base :</strong></li>
-            <ul>
-              <li class="text-décalé">Ajout d’équipes et de joueurs</li>
-              <li class="text-décalé">
-                Programmation et enregistrement des matchs
-              </li>
-              <li class="text-décalé">Stockage des scores et résultats</li>
-              <li class="text-décalé">Requêtes de classement par points</li>
-            </ul>
-          </ul>
-        </div>
-
-        <div class="bas">
-          <div class="comp">Compétences Développées <span>:</span></div>
-          <div class="lang">Modélisation de données</div>
-          <a href="sql.html" style="color: white"
-            ><div class="lang">SQL</div></a
-          >
-        </div>
-      </div>
+        <nav class="competences" aria-label="Compétences utilisées">
+          <span>Compétences utilisées <span class="bleu">:</span></span>
+          <a href="sql.html">SQL</a>
+        </nav>
+      </main>
     </div>
   </body>
 </html>

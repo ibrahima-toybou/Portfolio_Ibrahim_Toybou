@@ -1,90 +1,77 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="php.css" />
-    <title>Php</title>
+    <meta name="description" content="PHP : ce que sait faire Ibrahim Toybou et les projets où il l&#x27;utilise." />
+    <link rel="stylesheet" href="projet-detail.css" />
+    <title>PHP · Ibrahim Toybou</title>
   </head>
   <body>
-    <div class="container">
-      <h2 class="head">
-        PHP - Langage de <span>programmation côté serveur</span>
-      </h2>
-      <a id="retour" href="skills.html">Retour</a>
-      <div class="cartons">
-        <div class="haut">
-          <div class="carton">
-            <p>
-              <span class="color-text">PHP</span> (Hypertext Preprocessor) est
-              un
-              <span class="color-text">langage de programmation</span>
-              principalement utilisé pour le développement
-              <span class="color-text">web côté serveur</span>. Il permet de
-              <span class="color-text">générer dynamiquement</span> des pages
-              HTML, de
-              <span class="color-text">gérer des bases de données</span>, et de
-              traiter les <span class="color-text">requêtes utilisateur</span>.
-              <span class="color-text">PHP</span> est souvent utilisé en
-              combinaison avec des bases de données comme
-              <span class="color-text">MySQL</span> ou
-              <span class="color-text">PostgreSQL</span> pour créer des
-              applications web dynamiques.
-            </p>
-          </div>
-          <div class="carton">
-            <ol class="besoins" type="1">
-              <li>
-                Je maîtrise la
-                <span class="color-text">gestion des formulaires</span>,
-                notamment la validation des données avec des méthodes comme
-                <span class="color-text">$_POST</span> et
-                <span class="color-text">$_GET</span>.
-              </li>
-              <a href="flexbox.png">
-                <div class="preuve">voir un extrait</div></a
-              >
-              <li>
-                Je maîtrise l'intégration de
-                <span class="color-text">bases de données</span> avec
-                <span class="color-text">PDO</span> pour assurer une
-                <span class="color-text">connexion sécurisée</span>.
-              </li>
-              <a href="flexbox.png">
-                <div class="preuve">voir un extrait</div></a
-              >
-              <li>
-                Je maîtrise la
-                <span class="color-text">création de sessions</span> et la
-                gestion des <span class="color-text">cookies</span> pour
-                personnaliser l'expérience utilisateur.
-              </li>
+    <div class="page">
+      <header class="haut-page">
+        <a href="index.html" class="logo">Ibrahim<strong>.</strong></a>
+        <a href="skills.html" class="retour">&larr; Compétences</a>
+      </header>
 
-              <li>
-                Je suis encore en apprentissage pour l'utilisation avancée de
-                <span class="color-text">frameworks PHP</span> comme
-                <span class="color-text">Laravel</span> ou
-                <span class="color-text">Symfony</span>.
-              </li>
-              <li>
-                Je suis encore en apprentissage pour l'optimisation de la
-                <span class="color-text">performance</span> et la
-                <span class="color-text">sécurité</span> des applications PHP.
-              </li>
-            </ol>
+      <main>
+        <section class="entete">
+          <span class="etiquette">Compétence · Back-end et données</span>
+          <h1><span>PHP</span></h1>
+          <p class="accroche">
+            Langage côté serveur.
+          </p>
+        </section>
+
+        <section class="bloc">
+          <h2>En bref</h2>
+          <p>
+            <strong>PHP</strong> est un langage utilisé pour le développement web côté serveur. Il génère des pages HTML dynamiques, gère les bases de données et traite les requêtes des utilisateurs.
+          </p>
+          <p>
+            Il est souvent associé à <strong>MySQL</strong> ou <strong>PostgreSQL</strong>.
+          </p>
+        </section>
+
+        <div class="niveaux">
+        <section class="bloc">
+          <h2>Ce que je sais faire</h2>
+          <ul class="liste">
+            <li>Les formulaires et la validation des données (<code>$_POST</code>, <code>$_GET</code>)</li>
+            <li>La connexion sécurisée à une base de données avec <strong>PDO</strong></li>
+            <li>Les sessions et les cookies</li>
+          </ul>
+        </section>
+
+        <section class="bloc en-cours">
+          <h2>Ce que j’apprends encore</h2>
+          <ul class="liste">
+            <li>L’utilisation avancée de frameworks comme Laravel ou Symfony</li>
+            <li>L’optimisation des performances et la sécurité des applications PHP</li>
+          </ul>
+        </section>
+
+        </div>
+
+        <section class="bloc">
+          <h2>Extraits</h2>
+          <div class="extraits">
+            <a class="extrait" href="flexbox.png" target="_blank" rel="noopener">
+              <img src="flexbox.png" alt="Extrait de code PHP" loading="lazy" />
+              <span>Extrait de code PHP</span>
+            </a>
           </div>
-        </div>
-        <div class="bas">
-          <div class="comp">Projets utilisant PHP <span>:</span></div>
-          <a href="stage.html"><div class="lang">Stage premier année</div></a>
-          <a href="stage.deuxieme.html"
-            ><div class="lang">Stage deuxième année</div></a
-          >
-          <a href="tournoi.foot.html"
-            ><div class="lang">Base de données</div></a
-          >
-        </div>
-      </div>
+        </section>
+
+        <section class="bloc">
+          <h2>Projets avec PHP</h2>
+          <ul class="projets-lies">
+            <li><a href="stage.html">Stage chez EFCI</a></li>
+            <li><a href="stage.deuxieme.html">Stage chez ALPHA DIGITAL</a></li>
+          </ul>
+        </section>
+
+      </main>
     </div>
   </body>
 </html>

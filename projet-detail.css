@@ -284,3 +284,288 @@ a:focus-visible {
     transition: none !important;
   }
 }
+
+/* ---------- Pages principales : barre de navigation ---------- */
+.barre {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+  background: var(--fond);
+}
+
+.barre nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.barre nav a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 0.8rem;
+  border-radius: 999px;
+  font-weight: 700;
+  transition: color 0.3s var(--courbe), background 0.3s var(--courbe);
+}
+
+.barre nav a:hover {
+  color: var(--bleu);
+}
+
+.barre nav a[aria-current="page"] {
+  background: var(--bleu-doux);
+  color: var(--bleu);
+}
+
+@media (max-width: 600px) {
+  .barre {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+  .barre nav {
+    gap: 0;
+    margin-left: -0.5rem;
+  }
+  .barre nav a {
+    padding: 0 0.5rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* ---------- Extraits : captures cliquables ---------- */
+.extraits {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.extrait {
+  display: block;
+  border: 1px solid var(--bleu-trait);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--fond);
+  transition: border-color 0.3s var(--courbe), transform 0.3s var(--courbe);
+}
+
+.extrait:hover {
+  border-color: var(--bleu);
+  transform: translateY(-3px);
+}
+
+.extrait img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.extrait span {
+  display: block;
+  padding: 0.6rem 0.8rem;
+  font-size: 0.9rem;
+  color: var(--texte-2);
+}
+
+/* ---------- Compétences ---------- */
+.groupe {
+  margin-top: 2.5rem;
+}
+
+.groupe > h2 {
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--texte-2);
+  margin-bottom: 1rem;
+}
+
+.cartes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1rem;
+}
+
+.carte {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-height: 150px;
+  padding: 1.25rem;
+  background: var(--carte);
+  border: 1px solid var(--bleu-trait);
+  border-radius: 18px;
+  transition: border-color 0.3s var(--courbe), transform 0.3s var(--courbe);
+}
+
+.carte:hover {
+  border-color: var(--bleu);
+  transform: translateY(-4px);
+}
+
+.carte strong {
+  font-size: 1.5rem;
+}
+
+.carte p {
+  color: var(--texte-2);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.carte .compteur {
+  margin-top: auto;
+  font-size: 0.85rem;
+  color: var(--bleu);
+}
+
+/* Niveau : « J'utilise » et « J'apprends » */
+.niveaux {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.niveaux .bloc {
+  margin-bottom: 0;
+}
+
+.en-cours h2::before {
+  background: linear-gradient(180deg, var(--texte-2), transparent);
+}
+
+.en-cours .liste li::before {
+  content: "~";
+  color: var(--texte-2);
+}
+
+code {
+  font-family: inherit;
+  color: var(--bleu);
+}
+
+/* Projets liés à une compétence */
+.projets-lies {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.75rem;
+  list-style: none;
+  margin-top: 0.75rem;
+}
+
+.projets-lies a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--bleu-trait);
+  border-radius: 12px;
+  transition: border-color 0.3s var(--courbe), background 0.3s var(--courbe);
+}
+
+.projets-lies a::after {
+  content: "→";
+  color: var(--bleu);
+}
+
+.projets-lies a:hover {
+  border-color: var(--bleu);
+  background: var(--bleu-doux);
+}
+
+/* ---------- Contact ---------- */
+.formulaire {
+  display: grid;
+  gap: 1rem;
+}
+
+.champs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.champ {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.champ label {
+  font-size: 0.95rem;
+}
+
+.champ label small {
+  color: var(--texte-2);
+  font-weight: 400;
+}
+
+.champ input,
+.champ textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem 1rem;
+  font: inherit;
+  color: var(--texte);
+  background: var(--fond);
+  border: 1px solid var(--bleu-trait);
+  border-radius: 12px;
+  transition: border-color 0.3s var(--courbe);
+}
+
+.champ textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+.champ input:focus-visible,
+.champ textarea:focus-visible {
+  outline: 2px solid var(--bleu);
+  outline-offset: 2px;
+  border-color: var(--bleu);
+}
+
+.bouton {
+  justify-self: start;
+  min-height: 48px;
+  padding: 0.75rem 1.75rem;
+  font: inherit;
+  font-weight: 700;
+  color: #fff;
+  background: var(--bleu);
+  border: 2px solid var(--bleu);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.3s var(--courbe), color 0.3s var(--courbe);
+}
+
+.bouton:hover {
+  background: transparent;
+  color: var(--bleu);
+}
+
+.bouton:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: var(--texte-2);
+}
+
+.cache {
+  position: absolute;
+  left: -9999px;
+}

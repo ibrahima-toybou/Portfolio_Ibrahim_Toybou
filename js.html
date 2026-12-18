@@ -1,85 +1,69 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="js.css" />
-    <title>JavaScript</title>
+    <meta name="description" content="JavaScript : ce que sait faire Ibrahim Toybou et les projets où il l&#x27;utilise." />
+    <link rel="stylesheet" href="projet-detail.css" />
+    <title>JavaScript · Ibrahim Toybou</title>
   </head>
   <body>
-    <div class="container">
-      <h2 class="head">
-        JavaScript - Langage de <span>programmation pour le web</span>
-      </h2>
-      <a id="retour" href="skills.html">Retour</a>
-      <div class="cartons">
-        <div class="haut">
-          <div class="carton">
-            <p>
-              <span class="color-text">JavaScript</span> est un
-              <span class="color-text">langage de programmation</span> essentiel
-              pour ajouter de l'<span class="color-text">interactivité</span> et
-              des fonctionnalités <span class="color-text">dynamiques</span> aux
-              pages web. Contrairement à
-              <span class="color-text">HTML</span> (structure) et
-              <span class="color-text">CSS</span> (style),
-              <span class="color-text">JavaScript</span> permet de
-              <span class="color-text">manipuler</span> les éléments d'une page,
-              de répondre aux
-              <span class="color-text">actions de l'utilisateur</span> et de
-              <span class="color-text">communiquer</span> avec des serveurs pour
-              charger ou envoyer des données sans recharger la page.
-            </p>
-          </div>
-          <div class="carton">
-            <ol class="besoins" type="1">
-              <li>
-                Je maîtrise la
-                <span class="color-text">manipulation du DOM</span> (<span
-                  class="color-text"
-                  >Document Object Model</span
-                >) avec des méthodes comme
-                <span class="color-text">document.querySelector</span> et
-                <span class="color-text">innerHTML</span>.
-              </li>
-              <li>
-                Je maîtrise la
-                <span class="color-text">gestion des événements</span> comme les
-                clics, survols, et saisies avec des écouteurs tels que
-                <span class="color-text">addEventListener</span>.
-              </li>
-              <li>
-                Je maîtrise l'utilisation de
-                <span class="color-text">fetch</span> pour effectuer des
-                <span class="color-text">requêtes API</span> simples (par
-                exemple, charger des données depuis un serveur).
-              </li>
-              <li>
-                Je maîtrise le <span class="color-text">débogage</span> avec la
-                console JavaScript du navigateur.
-              </li>
-              <li>
-                Je suis encore en apprentissage pour la programmation
-                <span class="color-text">asynchrone avancée</span> avec
-                <span class="color-text">async/await</span> et la gestion des
-                <span class="color-text">promesses</span> complexes.
-              </li>
-              <li>
-                Je suis encore en apprentissage pour l'utilisation avancée des
-                frameworks comme <span class="color-text">React</span> ou
-                <span class="color-text">Vue.js</span>.
-              </li>
-            </ol>
-          </div>
+    <div class="page">
+      <header class="haut-page">
+        <a href="index.html" class="logo">Ibrahim<strong>.</strong></a>
+        <a href="skills.html" class="retour">&larr; Compétences</a>
+      </header>
+
+      <main>
+        <section class="entete">
+          <span class="etiquette">Compétence · Front-end</span>
+          <h1><span>JavaScript</span></h1>
+          <p class="accroche">
+            Langage de programmation pour le web.
+          </p>
+        </section>
+
+        <section class="bloc">
+          <h2>En bref</h2>
+          <p>
+            <strong>JavaScript</strong> ajoute de l’interactivité aux pages web. Là où HTML structure et CSS met en forme, JavaScript permet de manipuler la page, de répondre aux actions de l’utilisateur et d’échanger avec un serveur sans recharger la page.
+          </p>
+        </section>
+
+        <div class="niveaux">
+        <section class="bloc">
+          <h2>Ce que je sais faire</h2>
+          <ul class="liste">
+            <li>La manipulation du DOM, par exemple avec <code>document.querySelector</code></li>
+            <li>Les événements (clics, survols, saisies) avec <code>addEventListener</code></li>
+            <li>Les requêtes vers une API avec <code>fetch</code></li>
+            <li>Le débogage avec la console du navigateur</li>
+            <li><strong>React</strong>, que j’utilise dans mes projets récents (voir la page React)</li>
+          </ul>
+        </section>
+
+        <section class="bloc en-cours">
+          <h2>Ce que j’apprends encore</h2>
+          <ul class="liste">
+            <li>La programmation asynchrone avancée (<code>async/await</code>, promesses complexes)</li>
+            <li>D’autres frameworks comme Vue.js</li>
+          </ul>
+        </section>
+
         </div>
-        <div class="bas">
-          <div class="comp">Projets utilisant JavaScript <span>:</span></div>
-          <a href="stage.html"><div class="lang">Stage premier année</div></a>
-          <a href="stage.deuxieme.html"
-            ><div class="lang">Stage deuxième année</div></a
-          >
-        </div>
-      </div>
+
+        <section class="bloc">
+          <h2>Projets avec JavaScript</h2>
+          <ul class="projets-lies">
+            <li><a href="mtsango.html">Mtsango</a></li>
+            <li><a href="weu.html">WEU</a></li>
+            <li><a href="ushaguzi.html">Ushaguzi wa Madina</a></li>
+            <li><a href="stage.html">Stage chez EFCI</a></li>
+            <li><a href="stage.deuxieme.html">Stage chez ALPHA DIGITAL</a></li>
+          </ul>
+        </section>
+
+      </main>
     </div>
   </body>
 </html>

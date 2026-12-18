@@ -1,90 +1,110 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="stage.css" />
-    <title>Projet Java - Gestion de budget</title>
+    <meta name="description" content="Plateforme de gestion de budget en Java avec MySQL et JDBC, projet personnel d&#x27;Ibrahim Toybou." />
+    <link rel="stylesheet" href="projet-detail.css" />
+    <title>Gestion de budget en Java · Ibrahim Toybou</title>
   </head>
   <body>
-    <div class="container">
-      <h2 class="head">Projet personnel <span>Java</span></h2>
-      <a id="retour" href="project.html">Retour</a>
-      <div class="cartons">
-        <div class="haut">
-          <div class="carton">
-            <h3>Contexte</h3>
-            <p>
-              Ce projet a été réalisé dans le cadre d’un
-              <span class="color-text">projet personnel</span>. <br /><br />
-              J’ai développé une plateforme de
-              <span class="color-text">gestion de budget</span> en
-              <span class="color-text">Java</span>, permettant aux utilisateurs
-              de suivre leurs dépenses, revenus et soldes de manière centralisée
-              et sécurisée.
-            </p>
+    <div class="page">
+      <header class="haut-page">
+        <a href="index.html" class="logo">Ibrahim<strong>.</strong></a>
+        <a href="project.html" class="retour">&larr; Projets</a>
+      </header>
+
+      <main>
+        <section class="entete">
+          <span class="etiquette">Projet personnel</span>
+          <h1>Gestion de <span>budget</span></h1>
+          <p class="accroche">
+            Une application Java pour suivre ses dépenses, ses revenus et son solde au même endroit.
+          </p>
+          <ul class="tags">
+            <li>Java</li>
+            <li>MySQL</li>
+            <li>JDBC</li>
+          </ul>
+        </section>
+
+        <section class="faits" aria-label="Faits clés">
+          <div class="fait">
+            <span class="petit">Cadre</span>
+            <span class="grand">Projet personnel</span>
           </div>
-          <div class="carton">
-            <h3>Objectifs du projet</h3>
-            <ol class="besoins" type="1">
+          <div class="fait">
+            <span class="petit">Langage</span>
+            <span class="grand">Java</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Base</span>
+            <span class="grand">MySQL via JDBC</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Opérations</span>
+            <span class="grand">Ajouter, modifier, supprimer, consulter</span>
+          </div>
+        </section>
+
+        <div class="deux-colonnes">
+          <section class="bloc">
+            <h2>Contexte</h2>
+            <p>
+              J’ai développé une plateforme de <strong>gestion de budget</strong> en <strong>Java</strong>, qui permet de suivre ses dépenses, ses revenus et son solde de manière centralisée.
+            </p>
+          </section>
+
+          <section class="bloc">
+            <h2>Objectifs</h2>
+            <ul class="liste">
               <li>Mettre en pratique mes compétences en Java</li>
               <li>Mettre en place une base de données relationnelle (MySQL)</li>
               <li>Créer une interface utilisateur fonctionnelle</li>
               <li>Gérer les opérations CRUD sur les données financières</li>
               <li>Structurer un projet complet de bout en bout</li>
-            </ol>
-          </div>
-        </div>
-        <div class="milieu">
-          <h3 class="color-text">Fonctionnalités de la plateforme</h3>
-          <p>
-            L'application permet aux utilisateurs d’ajouter, modifier, supprimer
-            et consulter des opérations financières. Elle offre une vue
-            d’ensemble claire du solde actuel, des revenus et des dépenses.
-            <br /><br />
-            L’ensemble des données est stocké dans une base de données MySQL, et
-            les interactions sont gérées via JDBC.
-          </p>
-          <a href="sgb.png">
-            <div class="preuve">voir un extrait</div>
-          </a>
-          <ul class="technologies">
-            <li><strong>Technologies utilisées :</strong></li>
-            <ul>
-              <li class="text-décalé">Java</li>
-              <li class="text-décalé">MySQL</li>
-              <li class="text-décalé">JDBC</li>
             </ul>
-          </ul>
+          </section>
 
-          <ul class="fonctionnalites">
-            <li><strong>Compétences acquises :</strong></li>
-            <ul>
-              <li class="text-décalé">
-                Connexion à une base de données MySQL via JDBC
-              </li>
-              <li class="text-décalé">
-                Conception et modélisation de base de données
-              </li>
-              <li class="text-décalé">Programmation orientée objet (POO)</li>
-              <li class="text-décalé">Gestion des erreurs et des exceptions</li>
-              <li class="text-décalé">Organisation modulaire du code</li>
-            </ul>
+        </div>
+
+        <section class="bloc">
+          <h2>Fonctionnalités</h2>
+          <p>
+            L’application permet d’ajouter, modifier, supprimer et consulter des opérations financières, avec une vue d’ensemble du solde, des revenus et des dépenses.
+          </p>
+          <p>
+            Les données sont stockées dans <strong>MySQL</strong> et les échanges passent par <strong>JDBC</strong>.
+          </p>
+        </section>
+
+        <section class="bloc">
+          <h2>Ce que j’ai appris</h2>
+          <ul class="liste">
+            <li>Connexion à une base MySQL via JDBC</li>
+            <li>Conception et modélisation de base de données</li>
+            <li>Programmation orientée objet (POO)</li>
+            <li>Gestion des erreurs et des exceptions</li>
+            <li>Organisation modulaire du code</li>
           </ul>
-        </div>
-        <div class="bas">
-          <div class="comp">Compétences Acquises <span>:</span></div>
-          <a href="java.html" style="color: white">
-            <div class="lang">Java</div>
-          </a>
-          <a href="#" style="color: white">
-            <div class="lang">MySQL</div>
-          </a>
-          <a href="#" style="color: white">
-            <div class="lang">JDBC</div>
-          </a>
-        </div>
-      </div>
+        </section>
+
+        <section class="bloc">
+          <h2>Extraits</h2>
+          <div class="extraits">
+            <a class="extrait" href="sgb.png" target="_blank" rel="noopener">
+              <img src="sgb.png" alt="L’application de gestion de budget" loading="lazy" />
+              <span>L’application de gestion de budget</span>
+            </a>
+          </div>
+        </section>
+
+        <nav class="competences" aria-label="Compétences utilisées">
+          <span>Compétences utilisées <span class="bleu">:</span></span>
+          <a href="java.html">Java</a>
+          <a href="sql.html">SQL</a>
+        </nav>
+      </main>
     </div>
   </body>
 </html>

@@ -1,102 +1,115 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="stage.css" />
-    <title>Projet Phishing</title>
+    <meta name="description" content="Projet pédagogique de sensibilisation au phishing avec GoPhish à Diderot Éducation, par Ibrahim Toybou." />
+    <link rel="stylesheet" href="projet-detail.css" />
+    <title>Projet phishing · Ibrahim Toybou</title>
   </head>
   <body>
-    <div class="container">
-      <h2 class="head">Projet de <span>Sensibilisation au Phishing</span></h2>
-      <a id="retour" href="project.html">Retour</a>
-      <div class="cartons">
-        <div class="haut">
-          <div class="carton">
-            <h3>Contexte</h3>
-            <p>
-              Dans le cadre d’un projet pédagogique à
-              <span class="color-text">DIDEROT ÉDUCATION</span>, nous avons mené
-              une action de
-              <span class="color-text">sensibilisation au phishing</span> en
-              utilisant l’outil <span class="color-text">GoPhish</span>.
-              <br /><br />
-              L’objectif était de simuler une attaque d’hameçonnage de manière
-              encadrée et
-              <span class="color-text">avec l’autorisation</span> de
-              l'administration afin de sensibiliser nos camarades à la
-              <span class="color-text">sécurité informatique</span>.
-            </p>
+    <div class="page">
+      <header class="haut-page">
+        <a href="index.html" class="logo">Ibrahim<strong>.</strong></a>
+        <a href="project.html" class="retour">&larr; Projets</a>
+      </header>
+
+      <main>
+        <section class="entete">
+          <span class="etiquette">Projet pédagogique · Cybersécurité</span>
+          <h1>Sensibilisation au <span>phishing</span></h1>
+          <p class="accroche">
+            Une campagne d’hameçonnage simulée et encadrée, pour apprendre à nos camarades à repérer les pièges.
+          </p>
+          <ul class="tags">
+            <li>GoPhish</li>
+            <li>Serveur SMTP local</li>
+            <li>HTML</li>
+            <li>CSS</li>
+          </ul>
+        </section>
+
+        <section class="faits" aria-label="Faits clés">
+          <div class="fait">
+            <span class="petit">Cadre</span>
+            <span class="grand">Diderot Éducation</span>
           </div>
-          <div class="carton">
-            <h3>Objectifs</h3>
-            <ol class="besoins" type="1">
+          <div class="fait">
+            <span class="petit">Équipe</span>
+            <span class="grand">3 étudiants</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Outil</span>
+            <span class="grand">GoPhish</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Autorisation</span>
+            <span class="grand">Validée par l’école</span>
+          </div>
+        </section>
+
+        <div class="deux-colonnes">
+          <section class="bloc">
+            <h2>Contexte</h2>
+            <p>
+              Dans le cadre d’un projet pédagogique à <strong>Diderot Éducation</strong>, nous avons mené une action de sensibilisation au phishing avec l’outil <strong>GoPhish</strong>.
+            </p>
+            <p>
+              L’objectif : simuler une attaque d’hameçonnage de manière encadrée, avec l’autorisation de l’administration, pour sensibiliser nos camarades à la sécurité informatique.
+            </p>
+          </section>
+
+          <section class="bloc">
+            <h2>Objectifs</h2>
+            <ul class="liste">
               <li>Simuler une attaque de phishing réaliste</li>
-              <li>Observer les réactions des utilisateurs ciblés</li>
+              <li>Observer les réactions des personnes ciblées</li>
               <li>Sensibiliser les élèves aux bonnes pratiques</li>
               <li>Analyser les résultats de la campagne</li>
               <li>Proposer des recommandations de sécurité</li>
-            </ol>
-          </div>
-        </div>
-        <div class="milieu">
-          <h3 class="color-text">La mise en œuvre</h3>
-          <p>
-            En groupe de 3 étudiants, nous avons conçu une fausse campagne de
-            phishing en se faisant passer pour
-            <span class="color-text">la directrice de l’établissement</span>.
-            <br /><br />
-            Le message, au nom de la direction, demandait aux élèves de cliquer
-            sur un lien pour consulter un document important. Le tout a été fait
-            <span class="color-text"
-              >dans un cadre strictement pédagogique</span
-            >
-            et
-            <span class="color-text">avec validation préalable de l’école</span
-            >.
-          </p>
-          <h3 class="color-text">Étapes du projet</h3>
-          <br />
+            </ul>
+          </section>
 
-          <ul class="description">
-            <li>Création de l’email d’hameçonnage via GoPhish</li>
-            <a href="Email.png"> <div class="preuve">voir un extrait</div></a>
+        </div>
+
+        <section class="bloc">
+          <h2>Mise en œuvre</h2>
+          <p>
+            En groupe de 3, nous avons conçu une fausse campagne en nous faisant passer pour <strong>la directrice de l’établissement</strong>. Le message demandait aux élèves de cliquer sur un lien pour consulter un document important.
+          </p>
+          <p>
+            Le tout s’est fait <strong>dans un cadre strictement pédagogique</strong> et <strong>avec la validation préalable de l’école</strong>.
+          </p>
+          <ul class="liste">
+            <li>Création de l’email d’hameçonnage dans GoPhish</li>
             <li>Déploiement de la campagne vers d’autres classes</li>
             <li>Suivi des clics, ouvertures et réponses</li>
-            <a href="suivi.clic.png">
-              <div class="preuve">voir un extrait</div></a
-            >
             <li>Analyse des résultats et statistiques</li>
-
             <li>Présentation de nos conclusions en classe</li>
           </ul>
+        </section>
 
-          <ul class="technologies">
-            <br />
-            <li><strong>Outils et technologies :</strong></li>
-            <ul>
-              <li class="text-décalé">GoPhish</li>
-              <li class="text-décalé">Serveur SMTP local</li>
-              <li class="text-décalé">HTML/CSS pour l’email</li>
-            </ul>
-          </ul>
-        </div>
+        <section class="bloc">
+          <h2>Extraits</h2>
+          <div class="extraits">
+            <a class="extrait" href="Email.png" target="_blank" rel="noopener">
+              <img src="Email.png" alt="L’email d’hameçonnage" loading="lazy" />
+              <span>L’email d’hameçonnage</span>
+            </a>
+            <a class="extrait" href="suivi.clic.png" target="_blank" rel="noopener">
+              <img src="suivi.clic.png" alt="Suivi des clics dans GoPhish" loading="lazy" />
+              <span>Suivi des clics dans GoPhish</span>
+            </a>
+          </div>
+        </section>
 
-        <div class="bas">
-          <div class="comp">Compétences Mobilisées <span>:</span></div>
-          <a href="cyber.html" style="color: white"
-            ><div class="lang">Cybersécurité</div></a
-          >
-          <a href="html.html" style="color: white"
-            ><div class="lang">HTML</div></a
-          >
-          <a href="css.html" style="color: white"
-            ><div class="lang">CSS</div></a
-          >
-          <div class="lang">GoPhish</div>
-          <div class="lang">Travail en équipe</div>
-        </div>
-      </div>
+        <nav class="competences" aria-label="Compétences utilisées">
+          <span>Compétences utilisées <span class="bleu">:</span></span>
+          <a href="cyber.html">Cybersécurité</a>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+        </nav>
+      </main>
     </div>
   </body>
 </html>

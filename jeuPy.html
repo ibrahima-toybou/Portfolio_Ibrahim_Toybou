@@ -1,109 +1,107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="stage.css" />
-    <title>Jeu Aventure Python</title>
+    <meta name="description" content="Jeu d&#x27;aventure textuel en Python, projet pédagogique d&#x27;Ibrahim Toybou." />
+    <link rel="stylesheet" href="projet-detail.css" />
+    <title>Jeu d'aventure en Python · Ibrahim Toybou</title>
   </head>
   <body>
-    <div class="container">
-      <h2 class="head">Création d’un <span>Jeu d'Aventure en Python</span></h2>
-      <a id="retour" href="project.html">Retour</a>
-      <div class="cartons">
-        <div class="haut">
-          <div class="carton">
-            <h3>Contexte</h3>
-            <p>
-              Ce projet a été réalisé dans un
-              <span class="color-text">cadre pédagogique</span> visant à mettre
-              en pratique les bases de la programmation en
-              <span class="color-text">Python</span>. <br /><br />
-              L’objectif était de concevoir un
-              <span class="color-text">jeu d’aventure textuel</span> interactif,
-              entièrement joué dans le terminal. Ce type de jeu met en œuvre des
-              <span class="color-text">structures de contrôle</span>, des
-              <span class="color-text">fonctions</span>, des
-              <span class="color-text">listes</span> et des
-              <span class="color-text">conditions</span>.
-            </p>
+    <div class="page">
+      <header class="haut-page">
+        <a href="index.html" class="logo">Ibrahim<strong>.</strong></a>
+        <a href="project.html" class="retour">&larr; Projets</a>
+      </header>
+
+      <main>
+        <section class="entete">
+          <span class="etiquette">Projet pédagogique</span>
+          <h1>Jeu d’aventure en <span>Python</span></h1>
+          <p class="accroche">
+            Un jeu d’aventure textuel et interactif, entièrement joué dans le terminal.
+          </p>
+          <ul class="tags">
+            <li>Python</li>
+            <li>Terminal</li>
+          </ul>
+        </section>
+
+        <section class="faits" aria-label="Faits clés">
+          <div class="fait">
+            <span class="petit">Cadre</span>
+            <span class="grand">Projet pédagogique</span>
           </div>
-          <div class="carton">
-            <h3>Objectifs</h3>
-            <ol class="besoins" type="1">
+          <div class="fait">
+            <span class="petit">Langage</span>
+            <span class="grand">Python</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Interface</span>
+            <span class="grand">Terminal</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Fin de partie</span>
+            <span class="grand">Victoire ou défaite</span>
+          </div>
+        </section>
+
+        <div class="deux-colonnes">
+          <section class="bloc">
+            <h2>Contexte</h2>
+            <p>
+              Ce projet m’a permis de mettre en pratique les bases de la programmation en <strong>Python</strong>.
+            </p>
+            <p>
+              Un jeu d’aventure textuel fait travailler les <strong>structures de contrôle</strong>, les <strong>fonctions</strong>, les <strong>listes</strong> et les <strong>conditions</strong>.
+            </p>
+          </section>
+
+          <section class="bloc">
+            <h2>Objectifs</h2>
+            <ul class="liste">
               <li>Créer un jeu d’aventure simple et interactif</li>
-              <li>
-                Faire évoluer le joueur dans des forêts sombres et prendre des
-                décisions
-              </li>
-              <li>
-                Utiliser les bases de Python : fonctions, boucles, conditions
-              </li>
+              <li>Faire évoluer le joueur dans des forêts sombres en prenant des décisions</li>
+              <li>Utiliser les bases de Python : fonctions, boucles, conditions</li>
               <li>Afficher une narration fluide dans le terminal</li>
               <li>Rendre le jeu amusant</li>
-            </ol>
-          </div>
+            </ul>
+          </section>
+
         </div>
-        <div class="milieu">
-          <h3 class="color-text">Le fonctionnement du jeu</h3>
+
+        <section class="bloc">
+          <h2>Fonctionnement du jeu</h2>
           <p>
-            Le joueur incarne un aventurier qui explore forêts mystérieuse. À
-            chaque étape, il doit choisir une action : se déplacez vers la
-            gauche ou vers la droite. <br /><br />
-            Chaque choix a des conséquences : certains mènent à la victoire,
-            d’autres à la rencontre d'un démon aux yeux rouge qui lui fait
-            perdre des 10 poins. Le jeu est entièrement
-            <span class="color-text">basé sur du texte</span> et se joue via
-            l’invite de commandes.
+            Le joueur incarne un aventurier qui explore des forêts mystérieuses. À chaque étape, il choisit une direction : à gauche ou à droite.
           </p>
-          <a href="jeu.png"> <div class="preuve">voir un extrait</div></a>
-
-          <h3 class="color-text">Exemples de mécanique</h3>
-          <br />
-          <ul class="description">
-            <li>Utilisation de <code>input()</code> pour demander des choix</li>
-            <li>
-              Conditions <code>if / elif / else</code> pour l’arbre de décisions
-            </li>
-            <li>
-              Variables pour stocker l’état du joueur (inventaire, vie, etc.)
-            </li>
-            <li>Affichage dynamique via <code>print()</code></li>
+          <p>
+            Chaque choix a des conséquences : certains mènent à la victoire, d’autres à la rencontre d’un démon aux yeux rouges qui lui fait perdre 10 points.
+          </p>
+          <ul class="liste">
+            <li><code>input()</code> pour demander les choix du joueur</li>
+            <li><code>if / elif / else</code> pour l’arbre de décisions</li>
+            <li>Des variables pour l’état du joueur (inventaire, vie…)</li>
+            <li><code>print()</code> pour l’affichage de la narration</li>
+            <li>Un petit inventaire et une fin de partie : victoire ou défaite</li>
           </ul>
+        </section>
 
-          <ul class="technologies">
-            <br />
-            <li><strong>Technologies utilisées :</strong></li>
-            <ul>
-              <li class="text-décalé">Python</li>
-              <li class="text-décalé">Invite de commandes (Terminal)</li>
-            </ul>
-          </ul>
+        <section class="bloc">
+          <h2>Extraits</h2>
+          <div class="extraits">
+            <a class="extrait" href="jeu.png" target="_blank" rel="noopener">
+              <img src="jeu.png" alt="Une partie dans le terminal" loading="lazy" />
+              <span>Une partie dans le terminal</span>
+            </a>
+          </div>
+        </section>
 
-          <ul class="fonctionnalites">
-            <br />
-            <li><strong>Fonctionnalités du jeu :</strong></li>
-            <br />
-            <ul>
-              <li class="text-décalé">
-                Exploration de lieux avec narration textuelle
-              </li>
-              <li class="text-décalé">
-                Choix multiples influençant la suite de l’aventure
-              </li>
-              <li class="text-décalé">Gestion d’un petit inventaire</li>
-              <li class="text-décalé">Fin de partie : victoire ou défaite</li>
-            </ul>
-          </ul>
-        </div>
-
-        <div class="bas">
-          <div class="comp">Compétences Acquises <span>:</span></div>
-          <a href="py.html" style="color: white"
-            ><div class="lang">Python</div></a
-          >
-        </div>
-      </div>
+        <nav class="competences" aria-label="Compétences utilisées">
+          <span>Compétences utilisées <span class="bleu">:</span></span>
+          <a href="py.html">Python</a>
+        </nav>
+      </main>
     </div>
   </body>
 </html>

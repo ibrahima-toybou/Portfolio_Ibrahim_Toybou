@@ -1,73 +1,113 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
-      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <link rel="stylesheet" href="skills.css" />
-    <title>Compétences</title>
+    <meta name="description" content="Les compétences d&#x27;Ibrahim Toybou, développeur web : HTML, CSS, JavaScript, TypeScript, React, PHP, SQL, Supabase, Python, Java, cybersécurité." />
+    <link rel="stylesheet" href="projet-detail.css" />
+    <title>Compétences · Ibrahim Toybou</title>
   </head>
   <body>
-    <header class="header">
-      <a href="index.html" class="logo"
-        >Ibrahim<strong class="point">.</strong></a
-      >
-      <i class="fa-solid fa-bars" id="menu-icon"></i>
-      <nav class="navbar">
-        <a href="index.html" class="active">Accueil</a>
-        <a href="#skills">Compétences</a>
-        <a href="project.html">Projets</a>
-        <a href="contact.html">Contacts</a>
-        <!-- <a href="vt.html" id="vt">Veille Technologique</a> -->
-      </nav>
-    </header>
-    <!--HOME SECTION-->
+    <div class="page">
+      <header class="barre">
+        <a href="index.html" class="logo">Ibrahim<strong>.</strong></a>
+        <nav aria-label="Menu principal">
+          <a href="index.html">Accueil</a>
+          <a href="skills.html" aria-current="page">Compétences</a>
+          <a href="project.html">Projets</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </header>
 
-    <div class="containeur">
-      <div class="title">
-        <h1>Mes<strong id="my"> Compétences</strong></h1>
-      </div>
-      <div class="cartons">
-        <div class="first">
-          <a href="html.html"
-            ><div class="first-carton" id=""><img src="html.png" alt="" /></div
-          ></a>
-          <a href="css.html"
-            ><div class="first-carton" id=""><img src="CSS.png" alt="" /></div
-          ></a>
-          <a href="js.html"
-            ><div class="first-carton" id="">
-              <img src="javascript.jpg" alt="" /></div
-          ></a>
-          <a href="php.html"
-            ><div class="first-carton" id=""><img src="php.png" alt="" /></div
-          ></a>
-        </div>
-        <div class="seconde">
-          <a href="java.html"
-            ><div class="seconde-carton" id="">
-              <img src="java.png" alt="" /></div
-          ></a>
-          <a href="py.html"
-            ><div class="seconde-carton" id="">
-              <img src="python.png" alt="" /></div
-          ></a>
-          <a href="sql.html"
-            ><div class="seconde-carton" id=""><img src="sql.png" alt="" /></div
-          ></a>
-          <a href="cyber.html"
-            ><div class="seconde-carton" id="">
-              <img src="cyber.jpg" alt="" /></div
-          ></a>
-        </div>
-      </div>
+      <main>
+        <section class="entete">
+          <span class="etiquette">Compétences</span>
+          <h1>Mes <span>compétences</span></h1>
+          <p class="accroche">
+            Les langages et outils que j’utilise, regroupés par domaine. Chaque carte mène au détail et aux projets concernés.
+          </p>
+        </section>
+
+        <section class="groupe">
+          <h2>Front-end</h2>
+          <div class="cartes">
+            <a class="carte" href="html.html">
+              <strong>HTML</strong>
+              <p>La structure des pages web.</p>
+              <span class="compteur">6 projets &rarr;</span>
+            </a>
+            <a class="carte" href="css.html">
+              <strong>CSS</strong>
+              <p>La mise en forme et la mise en page.</p>
+              <span class="compteur">6 projets &rarr;</span>
+            </a>
+            <a class="carte" href="js.html">
+              <strong>JavaScript</strong>
+              <p>L’interactivité des pages web.</p>
+              <span class="compteur">5 projets &rarr;</span>
+            </a>
+            <a class="carte" href="typescript.html">
+              <strong>TypeScript</strong>
+              <p>JavaScript avec des types, pour un code plus sûr.</p>
+              <span class="compteur">2 projets &rarr;</span>
+            </a>
+            <a class="carte" href="react.html">
+              <strong>React</strong>
+              <p>La bibliothèque de mes applications récentes.</p>
+              <span class="compteur">3 projets &rarr;</span>
+            </a>
+          </div>
+        </section>
+
+        <section class="groupe">
+          <h2>Back-end et données</h2>
+          <div class="cartes">
+            <a class="carte" href="php.html">
+              <strong>PHP</strong>
+              <p>Le développement côté serveur.</p>
+              <span class="compteur">2 projets &rarr;</span>
+            </a>
+            <a class="carte" href="sql.html">
+              <strong>SQL</strong>
+              <p>Les bases de données relationnelles.</p>
+              <span class="compteur">6 projets &rarr;</span>
+            </a>
+            <a class="carte" href="supabase.html">
+              <strong>Supabase</strong>
+              <p>Base de données, connexion et serveur de mes apps.</p>
+              <span class="compteur">3 projets &rarr;</span>
+            </a>
+          </div>
+        </section>
+
+        <section class="groupe">
+          <h2>Autres langages</h2>
+          <div class="cartes">
+            <a class="carte" href="py.html">
+              <strong>Python</strong>
+              <p>Un langage simple et polyvalent.</p>
+              <span class="compteur">1 projet &rarr;</span>
+            </a>
+            <a class="carte" href="java.html">
+              <strong>Java</strong>
+              <p>La programmation orientée objet.</p>
+              <span class="compteur">1 projet &rarr;</span>
+            </a>
+          </div>
+        </section>
+
+        <section class="groupe">
+          <h2>Sécurité</h2>
+          <div class="cartes">
+            <a class="carte" href="cyber.html">
+              <strong>Cybersécurité</strong>
+              <p>Protéger les systèmes et les données.</p>
+              <span class="compteur">4 projets &rarr;</span>
+            </a>
+          </div>
+        </section>
+
+      </main>
     </div>
-    <script src="project.js"></script>
   </body>
 </html>

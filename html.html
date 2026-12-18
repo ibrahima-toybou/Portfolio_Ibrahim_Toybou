@@ -1,97 +1,81 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="html.css" />
-    <!--FONT-->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
-      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <title>Html</title>
+    <meta name="description" content="HTML : ce que sait faire Ibrahim Toybou et les projets où il l&#x27;utilise." />
+    <link rel="stylesheet" href="projet-detail.css" />
+    <title>HTML · Ibrahim Toybou</title>
   </head>
   <body>
-    <div class="container">
-      <h2 class="head">HTML - Langage de balisage <span>HyperText</span></h2>
-      <a id="retour" href="skills.html">Retour</a>
-      <div class="cartons">
-        <div class="haut">
-          <div class="carton">
-            <p>
-              <span class="color-text">HTML</span> (HyperText Markup Language)
-              est une
-              <span class="color-text"> langage de balisage</span> standard
-              utilisé pour créer des pages web. Il permet de
-              <span class="color-text">structurer</span> le contenu d'une page
-              en utilisant <span class="color-text">des balises</span> pour
-              définir des éléments comme les titres, les paragraphes, les
-              images, les liens, les tableaux, etc.<span class="color-text">
-                HTML </span
-              >sert de base à la construction d'un
-              <span class="color-text">site web</span> et est souvent utilisé en
-              combinaison avec des
-              <span class="color-text">langages </span>comme
-              <span class="color-text">CSS </span> et
-              <span class="color-text"> JavaScript</span>. <br />
-            </p>
-          </div>
-          <div class="carton">
-            <ol class="besoins" type="1">
-              <li>
-                Je maîtrise la structure de base d'une <br />
-                page HTML, y compris l'utilisation des balises
-                <span class="color-text"
-                  >&lt;html&gt;, &lt;head&gt;, &lt;body&gt;, &lt;header&gt;,
-                  &lt;footer&gt;</span
-                >,et autres.
-              </li>
-              <li>
-                Je suis capable de créer des éléments <br />
-                comme .<span class="color-text"
-                  >des titres, des listes, des liens,<br />
-                  des images et des formulaires</span
-                >
-              </li>
-              <li>
-                Je sais utiliser des attributs
-                <span class="color-text">HTML</span> pour personnaliser
-                l'apparence et le <br />comportement des éléments, comme
-                <span class="color-text">id, class, href, src</span>, etc
-              </li>
-              <a href="preuve-html2.png">
-                <div class="preuve">voir un extrait</div></a
-              >
-              <li>
-                Je suis à l'aise avec les formulaires pour collecter des
-                informations utilisateurs,<br />
-                tels que
-                <span class="color-text"
-                  >&lt;input&gt;, &lt;select&gt;, et &lt;textarea&gt;</span
-                >.
-              </li>
-              <li>
-                Je ne maîtrise pas encore les aspects plus avancés d'HTML5,
-                comme les APIs HTML5 (géolocalisation, stockage local, etc.),<br />
-                mais je suis en train d'apprendre.
-              </li>
-            </ol>
-          </div>
+    <div class="page">
+      <header class="haut-page">
+        <a href="index.html" class="logo">Ibrahim<strong>.</strong></a>
+        <a href="skills.html" class="retour">&larr; Compétences</a>
+      </header>
+
+      <main>
+        <section class="entete">
+          <span class="etiquette">Compétence · Front-end</span>
+          <h1><span>HTML</span></h1>
+          <p class="accroche">
+            Langage de balisage.
+          </p>
+        </section>
+
+        <section class="bloc">
+          <h2>En bref</h2>
+          <p>
+            <strong>HTML</strong> (HyperText Markup Language) est le langage de balisage standard pour créer des pages web. Il structure le contenu avec des balises : titres, paragraphes, images, liens, tableaux…
+          </p>
+          <p>
+            C’est la base de tout site web, utilisée avec <strong>CSS</strong> et <strong>JavaScript</strong>.
+          </p>
+        </section>
+
+        <div class="niveaux">
+        <section class="bloc">
+          <h2>Ce que je sais faire</h2>
+          <ul class="liste">
+            <li>La structure d’une page : <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;body&gt;</code>, <code>&lt;header&gt;</code>, <code>&lt;footer&gt;</code>…</li>
+            <li>Les titres, listes, liens, images et formulaires</li>
+            <li>Les attributs pour personnaliser les éléments : <code>id</code>, <code>class</code>, <code>href</code>, <code>src</code>…</li>
+            <li>Les formulaires : <code>&lt;input&gt;</code>, <code>&lt;select&gt;</code>, <code>&lt;textarea&gt;</code></li>
+          </ul>
+        </section>
+
+        <section class="bloc en-cours">
+          <h2>Ce que j’apprends encore</h2>
+          <ul class="liste">
+            <li>Les API avancées de HTML5 (géolocalisation, stockage local…)</li>
+          </ul>
+        </section>
+
         </div>
 
-        <div class="bas">
-          <div class="comp">Projets utilisant HTML <span>:</span></div>
-          <a href="stage.html"><div class="lang">Stage premier année</div></a>
-          <a href="stage.deuxieme.html"
-            ><div class="lang">Stage deuxième année</div></a
-          >
-          <a href="flexbox.html"><div class="lang">Flexbox</div></a>
-          <a href="gophish.html"><div class="lang">PHISHING</div></a>
-        </div>
-      </div>
+        <section class="bloc">
+          <h2>Extraits</h2>
+          <div class="extraits">
+            <a class="extrait" href="preuve-html2.png" target="_blank" rel="noopener">
+              <img src="preuve-html2.png" alt="Extrait de code HTML" loading="lazy" />
+              <span>Extrait de code HTML</span>
+            </a>
+          </div>
+        </section>
+
+        <section class="bloc">
+          <h2>Projets avec HTML</h2>
+          <ul class="projets-lies">
+            <li><a href="mtsango.html">Mtsango</a></li>
+            <li><a href="weu.html">WEU</a></li>
+            <li><a href="ushaguzi.html">Ushaguzi wa Madina</a></li>
+            <li><a href="stage.html">Stage chez EFCI</a></li>
+            <li><a href="stage.deuxieme.html">Stage chez ALPHA DIGITAL</a></li>
+            <li><a href="gophish.html">Phishing</a></li>
+          </ul>
+        </section>
+
+      </main>
     </div>
   </body>
 </html>

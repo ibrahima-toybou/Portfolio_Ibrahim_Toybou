@@ -1,177 +1,138 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="stage.css" />
-    <title>Stage</title>
+    <meta name="description" content="Stage chez EFCI : développement d&#x27;une plateforme de parrainage (front-end et base de données), par Ibrahim Toybou." />
+    <link rel="stylesheet" href="projet-detail.css" />
+    <title>Stage chez EFCI · Ibrahim Toybou</title>
   </head>
   <body>
-    <div class="container">
-      <h2 class="head">
-        Développement d'une <span>Plateformes de parrainage</span>
-      </h2>
-      <a id="retour" href="project.html">Retour</a>
-      <div class="cartons">
-        <div class="haut">
-          <div class="carton">
-            <h3>Contexte</h3>
+    <div class="page">
+      <header class="haut-page">
+        <a href="index.html" class="logo">Ibrahim<strong>.</strong></a>
+        <a href="project.html" class="retour">&larr; Projets</a>
+      </header>
+
+      <main>
+        <section class="entete">
+          <span class="etiquette">Stage · BTS SIO, 1re année</span>
+          <h1>Stage chez <span>EFCI</span></h1>
+          <p class="accroche">
+            Développement d’une plateforme de parrainage pour une agence d’assurance : interface et base de données.
+          </p>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>PHP</li>
+            <li>SQL</li>
+          </ul>
+        </section>
+
+        <section class="faits" aria-label="Faits clés">
+          <div class="fait">
+            <span class="petit">Type</span>
+            <span class="grand">Stage</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Durée</span>
+            <span class="grand">5 semaines</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Entreprise</span>
+            <span class="grand">Agence d’assurance</span>
+          </div>
+          <div class="fait">
+            <span class="petit">Réalisé</span>
+            <span class="grand">Front-end + base de données</span>
+          </div>
+        </section>
+
+        <div class="deux-colonnes">
+          <section class="bloc">
+            <h2>Contexte</h2>
             <p>
-              <span class="color-text">EFCI</span> est une
-              <span class="color-text">agence d'assurance</span> fondée en
-              <span class="color-text">2021</span> , spécialisée dans la
-              fourniture de
-              <span class="color-text">services d’assurance</span> pour
-              particuliers et professionnels.
-              <span class="color-text">L'agence</span> se distingue par une
-              approche centrée sur la
-              <span class="color-text">proximité avec ses clients</span>, mais
-              étant une <span class="color-text">jeune entreprise</span>, elle
-              cherche encore à élargir sa base de clients et à se positionner
-              comme un acteur incontournable dans son secteur. <br />
-
-              <br />Dans le cadre de cette
-              <span class="color-text">stratégie de croissance</span>, l'agence
-              a identifié le
-              <span class="color-text">bouche-à-oreille</span> comme un
-              <span class="color-text">levier d'acquisition client</span>
-              prometteur. Une partie importante de sa clientèle actuelle
-              provient de
-              <span class="color-text">recommandations informelles</span> de la
-              part de <span class="color-text">clients satisfaits</span>.
-              Toutefois, ces recommandations ne sont pas structurées ni
-              exploitées de manière optimale
+              <strong>EFCI</strong> est une agence d’assurance fondée en 2021, spécialisée dans les services d’assurance pour particuliers et professionnels. Jeune entreprise, elle cherche à élargir sa base de clients.
             </p>
-          </div>
-          <div class="carton">
-            <h3>Besoins</h3>
-            <ol class="besoins" type="1">
-              <li>
-                Créer un système structuré de
-                <span class="color-text">parrainage</span>
-              </li>
-              <li>
-                Simplifier la
-                <span class="color-text">gestion des récompenses</span>
-              </li>
-              <li>
-                <span class="color-text">Suivre les performances</span> du
-                programme
-              </li>
-              <li>
-                Intégration dans le flux de<br />
-                travail existant
-              </li>
-              <li>
-                <span class="color-text">Augmenter</span> la base de clients
-              </li>
-            </ol>
-          </div>
+            <p>
+              Une partie importante de sa clientèle vient du <strong>bouche-à-oreille</strong>. Ces recommandations n’étaient ni structurées ni exploitées : l’agence voulait en faire un vrai levier d’acquisition.
+            </p>
+          </section>
+
+          <section class="bloc">
+            <h2>Besoins</h2>
+            <ul class="liste">
+              <li>Créer un système structuré de parrainage</li>
+              <li>Simplifier la gestion des récompenses</li>
+              <li>Suivre les performances du programme</li>
+              <li>S’intégrer au fonctionnement existant</li>
+              <li>Augmenter la base de clients</li>
+            </ul>
+          </section>
+
         </div>
-        <div class="milieu">
-          <h3 class="color-text">La mise en œuvre</h3>
+
+        <section class="bloc">
+          <h2>Mise en œuvre</h2>
           <p>
-            Pendant mon stage chez EFCI, j'ai travaillé sur le développement
-            d’une plateforme pour la gestion des relations parrains-filleuls.
-            Bien que le projet n’ait pas été finalisé en raison du temps limité
-            (5 semaines), j’ai pu réaliser deux aspects essentiels : <br />
-
-            <br />1. Le développement de la partie front-end de la plateforme,
-            offrant une interface utilisateur claire et intuitive. <br />
-            <br />2. La création d’une base de données relationnelle permettant
-            de stocker les informations des clients ajoutés (parrains et
-            filleuls). <br />
+            J’ai travaillé sur une plateforme de gestion des relations parrains-filleuls. Le projet n’a pas pu être finalisé en 5 semaines, mais j’ai réalisé deux parties essentielles :
           </p>
-          <a href="EFCI-page3.png">
-            <div class="preuve">voir un extrait</div></a
-          >
-          <a href="EFCI-db.png"> <div class="preuve">voir un extrait</div></a>
+          <ul class="liste">
+            <li><strong>Le front-end</strong> : une interface claire, accessible et responsive</li>
+            <li><strong>La base de données relationnelle</strong> qui stocke les clients ajoutés (parrains et filleuls)</li>
+          </ul>
           <p>
-            <br />Ces travaux posent les bases nécessaires pour permettre à une
-            autre équipe de poursuivre le développement et intégrer les
-            fonctionnalités restantes.
+            Ces travaux posent les bases pour qu’une autre équipe poursuive le développement.
           </p>
+        </section>
 
-          <h3 class="color-text">Réalisations</h3>
-
-          <p><strong>Conception de la partie front-end</strong></p>
-          <br />
-          <ul class="description">
-            <li>
-              <strong>Description :</strong> J’ai conçu une interface
-              utilisateur accessible et responsive pour permettre :
-            </li>
-            <ul>
-              <br />
-              <li class="text-décalé">
-                Aux utilisateurs de se connecter avec un login et un mot de
-                passe.
-              </li>
-              <a href="Efci (2).png">
-                <div class="preuve">voir un extrait</div></a
-              >
-              <br />
-              <li class="text-décalé">
-                Aux parrains de voir le nombre et la liste de leurs filleuls .
-              </li>
-              <a href="EFCI-page.png">
-                <div class="preuve">voir un extrait</div></a
-              >
-              <br />
-              <li class="text-décalé">
-                Aux administrateurs de visualiser les clients ajoutés.
-              </li>
-            </ul>
+        <section class="bloc">
+          <h2>Fonctionnalités</h2>
+          <ul class="liste">
+            <li>Connexion des utilisateurs avec identifiant et mot de passe</li>
+            <li>Pour les parrains : nombre et liste de leurs filleuls</li>
+            <li>Pour les administrateurs : visualisation des clients ajoutés</li>
+            <li>Formulaire pour ajouter un parrain et son filleul</li>
+            <li>Liste dynamique des clients ajoutés</li>
           </ul>
+        </section>
 
-          <ul class="technologies">
-            <br />
-            <li><strong>Technologies utilisées :</strong></li>
-            <ul>
-              <br />
-              <li class="text-décalé">
-                HTML/CSS pour la structure et le style de l’interface.
-                <a href="EFCI-css (2).png">
-                  <div class="preuve">voir un extrait</div></a
-                >
-              </li>
-              <br />
-            </ul>
-          </ul>
+        <section class="bloc">
+          <h2>Extraits</h2>
+          <div class="extraits">
+            <a class="extrait" href="EFCI-page3.png" target="_blank" rel="noopener">
+              <img src="EFCI-page3.png" alt="Modèle de données (MCD)" loading="lazy" />
+              <span>Modèle de données (MCD)</span>
+            </a>
+            <a class="extrait" href="EFCI-db.png" target="_blank" rel="noopener">
+              <img src="EFCI-db.png" alt="Clients enregistrés dans la base" loading="lazy" />
+              <span>Clients enregistrés dans la base</span>
+            </a>
+            <a class="extrait" href="Efci (2).png" target="_blank" rel="noopener">
+              <img src="Efci (2).png" alt="Page de connexion" loading="lazy" />
+              <span>Page de connexion</span>
+            </a>
+            <a class="extrait" href="EFCI-page.png" target="_blank" rel="noopener">
+              <img src="EFCI-page.png" alt="Liste des filleuls" loading="lazy" />
+              <span>Liste des filleuls</span>
+            </a>
+            <a class="extrait" href="EFCI-css (2).png" target="_blank" rel="noopener">
+              <img src="EFCI-css (2).png" alt="Code CSS de l’interface" loading="lazy" />
+              <span>Code CSS de l’interface</span>
+            </a>
+          </div>
+        </section>
 
-          <ul class="fonctionnalites">
-            <br />
-            <li><strong>Fonctionnalités éveloppées :</strong></li>
-            <ul>
-              <br />
-              <li class="text-décalé">
-                Un formulaire pour ajouter un parrain et son filleul.
-              </li>
-              <br />
-              <li class="text-décalé">
-                Une page de visualisation des clients ajoutés avec une liste
-                dynamique.
-              </li>
-            </ul>
-          </ul>
-        </div>
-        <div class="bas">
-          <div class="comp">Compétences Utilisés <span>:</span></div>
-          <a href="html.html" style="color: white"
-            ><div class="lang">HTML</div></a
-          >
-          <a href="css.html" style="color: white"
-            ><div class="lang">CSS</div></a
-          >
-          <a href="js.html" style="color: white"><div class="lang">JS</div></a>
-          <a href="sql.html" style="color: white"
-            ><div class="lang">SQL</div></a
-          >
-          <a href="php.html" style="color: white"
-            ><div class="lang">PHP</div></a
-          >
-        </div>
-      </div>
+        <nav class="competences" aria-label="Compétences utilisées">
+          <span>Compétences utilisées <span class="bleu">:</span></span>
+          <a href="html.html">HTML</a>
+          <a href="css.html">CSS</a>
+          <a href="js.html">JavaScript</a>
+          <a href="sql.html">SQL</a>
+          <a href="php.html">PHP</a>
+        </nav>
+      </main>
     </div>
   </body>
 </html>
